@@ -11,11 +11,3 @@ PDF → page-wise chunks → Chroma (vectors) + PostgreSQL (text)
 Question → rewrite using chat history → BM25 + vector (RRF) → cross-encoder rerank → cited answer
 
 LangGraph runs the question flow. Role filters apply before retrieval, so restricted text never reaches the model.
-
-## Evaluate
-Edit `backend/evaluate.py` with 30+ real questions, then run it inside the api container.
-
-## Limits (good interview topics)
-- BM25 is rebuilt per query: fine for a demo, use OpenSearch or Postgres full-text at scale.
-- Chroma and Postgres writes are not one transaction.
-- Demo users share one password. No OCR, rate limiting or streaming.
