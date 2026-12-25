@@ -1,0 +1,8 @@
+:root{color-scheme:light dark;font:16px/1.55 "Segoe UI",system-ui,sans-serif}
+body{max-width:44rem;margin:auto;padding:1rem}
+input,select,button{font:inherit;padding:.5rem;margin:.2rem 0}
+form{display:flex;gap:.5rem;flex-wrap:wrap}
+form input:not([type=file]){flex:1}
+.msg{white-space:pre-wrap;padding:.6rem 0;border-bottom:1px solid #8884}
+.you{font-weight:600}
+.src{display:inline-block;border-left:3px solid #2f7d6d;padding:0 .5rem;margin:.3rem .5rem 0 0;font-size:.85rem}
